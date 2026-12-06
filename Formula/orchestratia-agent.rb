@@ -3,8 +3,8 @@ class OrchestratiaAgent < Formula
 
   desc "Cross-platform daemon for AI agent orchestration"
   homepage "https://orchestratia.com"
-  url "https://github.com/kumarimlab/orchestratia-agent/archive/refs/tags/v0.36.0.tar.gz"
-  sha256 "6686e1fb3055a4f39d9c54d592d667f0de322d651fcdab04f46845c2fa25fcf5"
+  url "https://github.com/kumarimlab/orchestratia-agent/archive/refs/tags/v0.37.0.tar.gz"
+  sha256 "99ed799a36ceba05402cb7adbe7647eea6411f084dec6fed993b2aa0ff7b96ad"
   license "MIT"
   head "https://github.com/kumarimlab/orchestratia-agent.git", branch: "main"
 
